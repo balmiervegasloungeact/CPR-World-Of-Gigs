@@ -29,18 +29,17 @@ No PDF handy? **Import pasted text…** accepts the Mission Tags pages (book pp.
 mission-type pages (pp. 159–167) copied from a PDF reader.
 
 ## Running the month
-1. **Fixers** tab: drag Fixer actors in (rank is read from the Fixer role when possible) or add them by name.
-   Set each Operator rank.
-2. **Gigs** tab: **Advance a week** or **Simulate a month**. For each active fixer:
-   - roll d10 (configurable); at or under their rank, a gig comes up on day 1d7;
-   - the gig rolls type, two mission tags, the type's tables and a heat (1d10);
-   - every week the gig is open, roll d10: at or under its heat, a rival crew takes it (day rolled for that week);
-   - optional: roll the rival crew's outcome (2d6 + crew-quality modifier). Failures are flagged **follow-up**.
-3. Each gig gets a GM-only journal in *World of Gigs — Gig Board* with a **Gig** page (regenerated) and a
-   **Pitch & Notes** page that's yours (never overwritten). Write the two-sentence pitch there.
-4. When the players take a job, click the group icon on its row. It stops rolling heat.
-
-One whispered chat summary is posted per run.
+The Gigs tab shows the steps; the next one is in bold.
+1. **Fixers** tab: drag Fixer actors in (rank read from the Fixer role) or add them by name and Operator rank.
+2. **Simulate a month** (or **Advance** week by week). Per active fixer each week: d10 ≤ rank → a gig on day 1d7,
+   with type, two mission tags, the type's tables and heat (1d10). Every week a gig stays open: d10 ≤ heat →
+   a rival crew takes it. Rival outcomes (2d6 + crew quality) can roll automatically; failures get a **follow-up** flag.
+3. **Put N on calendar** (needs Simple Calendar): the earliest new week starts on today's in-world date. Each gig
+   gets dates and a GM-only Simple Calendar note linking to its journal. Already-dated gigs keep their dates.
+4. **Pitch**: every gig gets a two-sentence draft pitch — hover the fixer name, open the journal, or re-roll it
+   with the speech-bubble icon. The **Pitch & Notes** page starts with the draft and is never overwritten.
+5. When the crew bites, click the group icon (taken by the players). **Clean up** deletes the journals and calendar
+   notes of gigs taken by rivals or closed (optionally stale open ones); the players' gigs are never touched.
 
 ## Console
 `game.modules.get('world-of-gigs').api.report()` — version, import status, board summary, compendium check.
