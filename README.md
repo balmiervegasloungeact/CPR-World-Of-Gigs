@@ -13,7 +13,7 @@ Setup → Add-on Modules → Install Module → Manifest URL:
 
 Requires Foundry 12 and the `cyberpunk-red-core` system.
 
-## First run: import the mission tags (once per world)
+## First run: import the mission tags (once per Foundry server)
 The mission-tag journals and six mission-type tables come from **your own copy** of *Cities Without Number*
 (the free edition works). The module does not ship that text.
 
@@ -21,6 +21,9 @@ The mission-tag journals and six mission-type tables come from **your own copy**
 2. **Book import** tab → **Import from PDF…** and pick your CWN PDF. It is read locally in your browser.
 3. The *World of Gigs Journals* compendium now has full entries, and the Defense, Espionage, Retrieval,
    Scouting and Smuggling generators use their own tables.
+
+The extracted text is saved to `Data/world-of-gigs-data/cwn-library.json`. Every world shares it and module
+updates refill the compendiums from it — you import once. Imported entries are never overwritten by placeholders.
 
 No PDF handy? **Import pasted text…** accepts the Mission Tags pages (book pp. 145–157) and the
 mission-type pages (pp. 159–167) copied from a PDF reader.
