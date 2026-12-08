@@ -2,7 +2,7 @@
   "id": "world-of-gigs",
   "title": "CPR: World of Gigs",
   "description": "Cities Without Number gig generator for Cyberpunk RED, with a weekly fixer/heat simulation (Gig Board) and an importer that restores the mission-tag journals from your own copy of the book. Fork of TheFlatline's World of Gigs.",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "authors": [
     {
       "name": "TheFlatline",
@@ -15,7 +15,7 @@
   ],
   "url": "https://github.com/balmiervegasloungeact/CPR-World-Of-Gigs",
   "manifest": "https://github.com/balmiervegasloungeact/CPR-World-Of-Gigs/releases/latest/download/module.json",
-  "download": "https://github.com/balmiervegasloungeact/CPR-World-Of-Gigs/releases/download/v1.4.1/world-of-gigs.zip",
+  "download": "https://github.com/balmiervegasloungeact/CPR-World-Of-Gigs/releases/download/v1.5.0/world-of-gigs.zip",
   "compatibility": {
     "minimum": "12",
     "verified": "12.343",

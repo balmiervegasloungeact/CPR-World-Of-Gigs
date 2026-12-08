@@ -2,7 +2,7 @@
 
 A *Cities Without Number* gig generator for **Cyberpunk RED** in Foundry VTT 12, plus a **Gig Board** that runs the
 "hum of business" between sessions: each fixer the crew knows posts gigs week by week, rival crews snap them up
-based on heat, and the outcomes leave follow-up hooks.
+based on heat.
 
 Fork of [TheFlatline's World of Gigs](https://github.com/Flatline42/CPR-World-Of-Gigs). Same module id
 (`world-of-gigs`), so it updates an existing install in place.
@@ -33,7 +33,7 @@ The Gigs tab shows the steps; the next one is in bold.
 1. **Fixers** tab: drag Fixer actors in (rank read from the Fixer role) or add them by name and Operator rank.
 2. **Simulate a month** (or **Advance** week by week). Per active fixer each week: d10 ≤ rank → a gig on day 1d7,
    with type, two mission tags, the type's tables and heat (1d10). Every week a gig stays open: d10 ≤ heat →
-   a rival crew takes it. Rival outcomes (2d6 + crew quality) can roll automatically; failures get a **follow-up** flag.
+   a rival crew takes it.
 3. **Put N on calendar** (needs Simple Calendar): the earliest new week starts on today's in-world date. Each gig
    gets dates and a GM-only Simple Calendar note linking to its journal. Already-dated gigs keep their dates.
 4. **Pitch**: every gig gets a two-sentence draft pitch — hover the fixer name, open the journal, or re-roll it
@@ -60,20 +60,31 @@ The board's *How the city works* panel repeats this.
   one on the board once you know how much armed resistance the gig has. Cities Without Number never changes the pay.
 - **Outline:** patron, the job, why they hire out, complication, twist, where.
 - **Building blocks:** one Enemy, Friend, Complication, Thing and Place from each mission tag, ready to blend.
+- **Encounters:** street encounters from your own Cyberpunk RED encounter compendium (setting *Encounter tables
+  compendium*, found automatically if blank). Easy Job: one optional easy encounter. Typical Job: one typical.
+  Dangerous Job: two, one typical and one deadly. Zone and time of day follow the job; entries that fit the gig
+  are favoured. Re-roll per gig on the board.
 - **How to run this gig:** the Cities Without Number mission procedure in short: hook now, build after the crew
   takes it, clean up after the run.
 
 ## Night City Map (optional)
 With [Night City Map](https://github.com/samroaleksej-bit/night-city-map) active (setting *Publish gigs to the Night
 City Map Agent*, on by default). Nothing is placed on the map.
-- **Contacts:** every fixer on the Gig Board becomes an Agent contact (visible to all players at first). Edit the
-  portrait, caption or who can see them in the Agent; your edits are kept.
+- **Contacts:** every fixer on the Gig Board becomes an Agent contact. With *Fixer PCs only* (default) only players
+  whose character has the Fixer role see it, updated automatically; otherwise everyone does and you set visibility.
 - **Gigs tab:** a gig that is on the street appears in **Agent → Gigs** with the pitch and the pay per person.
 - **Texts:** setting *Fixers text the pitch* (on by default) has the fixer send the pitch as an Agent message to the
-  players who can see that fixer's contact.
+  players who can see that fixer's contact. Nothing is sent until the gig is on Simple Calendar and its day arrives.
+- **Gigs tab:** NCM shows its Gigs tab to every player; World of Gigs cannot limit that tab to Fixer PCs.
 - **Taking a gig:** players press **Take** in the Agent; the board marks it *Taken by the players*.
 - When the rival claim date passes it leaves the Gigs tab. Mark it *Completed* or *Failed* in NCM to close it here.
   Your own NCM gigs and contacts are never touched.
+
+## Cleanup
+- Gigs a rival crew took are deleted automatically (journal and calendar note) once the in-world date passes the
+  claim date (setting *Clear gigs rival crews have taken*). The players' gigs are never touched.
+- **Clean up** on the board deletes rival-taken, closed and optionally stale gigs, and any Simple Calendar notes left
+  behind by older versions. **Reset board** removes the calendar notes too.
 
 ## Console
 `game.modules.get('world-of-gigs').api.report()` — version, import status, board summary, compendium check.
