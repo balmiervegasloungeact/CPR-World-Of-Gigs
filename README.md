@@ -42,25 +42,38 @@ The Gigs tab shows the steps; the next one is in bold.
    notes of gigs taken by rivals or closed (optionally stale open ones); the players' gigs are never touched.
 
 ## How the city works
-The month you simulate is **your prep**; the players don't see it as a list. Each gig surfaces **on its own day**
-and stays *On the street now* until a rival crew takes it (the simulation may already know that date — until it
-arrives, the crew can still beat the rivals). The crew has to go looking: call fixers, work their spots, answer
-contacts. When they find a gig, give them the pitch; when they accept, flesh it out before the next session.
-The Gig Board's **Today** column and **On the street now** filter show exactly this; *How the city works* on the
-board repeats it.
+1. **Prep:** *Simulate a month* rolls four weeks ahead. Each week every active fixer rolls d10; at or under their
+   Operator rank they get a gig that week, on a random day (1d7). The players see none of this.
+2. **Dates:** *Put on calendar* makes today's in-world date day 1 of the earliest new week.
+3. **The window:** from its date a gig is *On the street now*. Rival crews are rolled weekly: in the week it appears
+   and every week after, d10 at or under its heat means a rival crew takes it on a rolled day of that week.
+4. **The crew bites:** they can take it any day from its street date until the rival claim date. When they actually
+   do the job is up to them.
+5. **Build it:** open the gig journal. *How to run this gig* walks you through fleshing it out.
+The board's *How the city works* panel repeats this.
+
+## What each gig contains
+- **Suggested pitch:** two sentences in plain fixer talk: the job and who wants it, then pay per head and risk. Re-roll it or edit it; the
+  *Pitch & Notes* page is yours and never overwritten.
+- **Job type and pay (Cyberpunk RED only):** Easy 500eb, Typical 1,000eb, Dangerous 2,000eb, always per person,
+  whoever turns up. The module suggests a job type with a d6 (1-2 Easy, 3-5 Typical, 6 Dangerous); you set the real
+  one on the board once you know how much armed resistance the gig has. Cities Without Number never changes the pay.
+- **Outline:** patron, the job, why they hire out, complication, twist, where.
+- **Building blocks:** one Enemy, Friend, Complication, Thing and Place from each mission tag, ready to blend.
+- **How to run this gig:** the Cities Without Number mission procedure in short: hook now, build after the crew
+  takes it, clean up after the run.
 
 ## Night City Map (optional)
-With [Night City Map](https://github.com/samroaleksej-bit/night-city-map) active (setting *Publish gigs to Night
-City Map*, on by default):
-- A gig that is on the street appears as a **“?” rumor** next to a meeting place on the map and in the **Agent →
-  Gigs** tab, with the pitch as its description. Players get NCM's *NEW GIG* pop-up.
-- Players press **Take** (map panel or Agent). The board marks the gig *Taken by the players*; on the map it is
-  *Active*.
-- When the rival claim date passes, the rumor disappears. Gigs not yet on the street are not on the map.
-- On the map you may edit the title, description, reward or meeting place — they are kept. Mark it *Completed* or
-  *Failed* there to close it on the board. Deleting a World of Gigs rumor on the map keeps it off the map.
-- Optional setting *Fixers text the crew*: the fixer also sends the pitch to everyone in the Agent phone.
-- Your own NCM gigs are never touched.
+With [Night City Map](https://github.com/samroaleksej-bit/night-city-map) active (setting *Publish gigs to the Night
+City Map Agent*, on by default). Nothing is placed on the map.
+- **Contacts:** every fixer on the Gig Board becomes an Agent contact (visible to all players at first). Edit the
+  portrait, caption or who can see them in the Agent; your edits are kept.
+- **Gigs tab:** a gig that is on the street appears in **Agent → Gigs** with the pitch and the pay per person.
+- **Texts:** setting *Fixers text the pitch* (on by default) has the fixer send the pitch as an Agent message to the
+  players who can see that fixer's contact.
+- **Taking a gig:** players press **Take** in the Agent; the board marks it *Taken by the players*.
+- When the rival claim date passes it leaves the Gigs tab. Mark it *Completed* or *Failed* in NCM to close it here.
+  Your own NCM gigs and contacts are never touched.
 
 ## Console
 `game.modules.get('world-of-gigs').api.report()` — version, import status, board summary, compendium check.
