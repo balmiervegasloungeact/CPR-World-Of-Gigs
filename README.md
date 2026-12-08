@@ -41,6 +41,27 @@ The Gigs tab shows the steps; the next one is in bold.
 5. When the crew bites, click the group icon (taken by the players). **Clean up** deletes the journals and calendar
    notes of gigs taken by rivals or closed (optionally stale open ones); the players' gigs are never touched.
 
+## How the city works
+The month you simulate is **your prep**; the players don't see it as a list. Each gig surfaces **on its own day**
+and stays *On the street now* until a rival crew takes it (the simulation may already know that date — until it
+arrives, the crew can still beat the rivals). The crew has to go looking: call fixers, work their spots, answer
+contacts. When they find a gig, give them the pitch; when they accept, flesh it out before the next session.
+The Gig Board's **Today** column and **On the street now** filter show exactly this; *How the city works* on the
+board repeats it.
+
+## Night City Map (optional)
+With [Night City Map](https://github.com/samroaleksej-bit/night-city-map) active (setting *Publish gigs to Night
+City Map*, on by default):
+- A gig that is on the street appears as a **“?” rumor** next to a meeting place on the map and in the **Agent →
+  Gigs** tab, with the pitch as its description. Players get NCM's *NEW GIG* pop-up.
+- Players press **Take** (map panel or Agent). The board marks the gig *Taken by the players*; on the map it is
+  *Active*.
+- When the rival claim date passes, the rumor disappears. Gigs not yet on the street are not on the map.
+- On the map you may edit the title, description, reward or meeting place — they are kept. Mark it *Completed* or
+  *Failed* there to close it on the board. Deleting a World of Gigs rumor on the map keeps it off the map.
+- Optional setting *Fixers text the crew*: the fixer also sends the pitch to everyone in the Agent phone.
+- Your own NCM gigs are never touched.
+
 ## Console
 `game.modules.get('world-of-gigs').api.report()` — version, import status, board summary, compendium check.
 
