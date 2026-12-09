@@ -53,8 +53,11 @@ The Gigs tab shows the steps; the next one is in bold.
 The board's *How the city works* panel repeats this.
 
 ## What each gig contains
-- **Suggested pitch:** two sentences in plain fixer talk: the job and who wants it, then pay per head and risk. Re-roll it or edit it; the
-  *Pitch & Notes* page is yours and never overwritten.
+- **Suggested pitch:** only what a fixer knows before the crew commits: the mission type in plain words, the
+  client (anonymous for Espionage, Murder, Sabotage, Smuggling and Theft), the mission-type details as sentences,
+  any faction rolled for the client or the details (named only when the client isn't anonymous), then pay per
+  head and risk. Never the second ("turns into") type, the Twist, or anything from the mission tags. After a
+  blank line, the heat in words. Re-roll or edit it; the *Pitch & Notes* page is yours.
 - **Job type and pay (Cyberpunk RED only):** Easy 500eb, Typical 1,000eb, Dangerous 2,000eb, always per person,
   whoever turns up. The module suggests a job type with a d6 (1-2 Easy, 3-5 Typical, 6 Dangerous); you set the real
   one on the board once you know how much armed resistance the gig has. Cities Without Number never changes the pay.
@@ -67,6 +70,9 @@ The board's *How the city works* panel repeats this.
   **Book & tables** tab, or let it find one). Easy Job: one optional easy encounter. Typical Job: one typical.
   Dangerous Job: two, one typical and one deadly. Zone and time of day follow the job; entries that fit the gig
   are favoured. Re-roll per gig on the board.
+- **Book text in the journal:** each mission type's introduction (under its heading) and each mission tag's
+  description (under the tag), from your imported PDF. Import again after updating to 1.6.0 to add the type
+  introductions.
 - **How to run this gig:** the Cities Without Number mission procedure in short: hook now, build after the crew
   takes it, clean up after the run.
 
@@ -81,8 +87,8 @@ City Map Agent*, on by default). Nothing is placed on the map.
 - **Gigs tab:** NCM shows its Gigs tab to every player; World of Gigs cannot limit that tab to Fixer PCs.
 - **Taking a gig:** players press **Take** in the Agent; the GM gets a **Take** button there too and picks the
   character. The board marks it *Taken by the players*.
-- **Heat:** the pitch that goes out ends with a blank line and the gig's heat ("Heat 8: Everyone is considering this
-  job. It won't last.").
+- **Heat:** the pitch that goes out ends with a blank line and the gig's heat in words ("Everyone is considering
+  this job. It won't last.").
 - When the rival claim date passes it leaves the Gigs tab. Mark it *Completed* or *Failed* in NCM to close it here.
   Your own NCM gigs and contacts are never touched.
 
