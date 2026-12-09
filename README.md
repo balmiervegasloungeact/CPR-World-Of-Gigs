@@ -60,8 +60,11 @@ The board's *How the city works* panel repeats this.
   one on the board once you know how much armed resistance the gig has. Cities Without Number never changes the pay.
 - **Outline:** patron, the job, why they hire out, complication, twist, where.
 - **Building blocks:** one Enemy, Friend, Complication, Thing and Place from each mission tag, ready to blend.
-- **Encounters:** street encounters from your own Cyberpunk RED encounter compendium (setting *Encounter tables
-  compendium*, found automatically if blank). Easy Job: one optional easy encounter. Typical Job: one typical.
+- **Factions:** when the client is a gang, crime boss, corp or fixer (or a mission tag implies a gang, cult, nomads,
+  corp or syndicate), the gig rolls which one on your **WoG Clients** tables (made by the WoG client-table macros,
+  found automatically). Shown in the Outline and a Factions section; named in the pitch unless the job is anonymous.
+- **Encounters:** street encounters from your own Cyberpunk RED encounter compendium (pick it on the Gig Board,
+  **Book & tables** tab, or let it find one). Easy Job: one optional easy encounter. Typical Job: one typical.
   Dangerous Job: two, one typical and one deadly. Zone and time of day follow the job; entries that fit the gig
   are favoured. Re-roll per gig on the board.
 - **How to run this gig:** the Cities Without Number mission procedure in short: hook now, build after the crew
@@ -76,7 +79,10 @@ City Map Agent*, on by default). Nothing is placed on the map.
 - **Texts:** setting *Fixers text the pitch* (on by default) has the fixer send the pitch as an Agent message to the
   players who can see that fixer's contact. Nothing is sent until the gig is on Simple Calendar and its day arrives.
 - **Gigs tab:** NCM shows its Gigs tab to every player; World of Gigs cannot limit that tab to Fixer PCs.
-- **Taking a gig:** players press **Take** in the Agent; the board marks it *Taken by the players*.
+- **Taking a gig:** players press **Take** in the Agent; the GM gets a **Take** button there too and picks the
+  character. The board marks it *Taken by the players*.
+- **Heat:** the pitch that goes out ends with a blank line and the gig's heat ("Heat 8: Everyone is considering this
+  job. It won't last.").
 - When the rival claim date passes it leaves the Gigs tab. Mark it *Completed* or *Failed* in NCM to close it here.
   Your own NCM gigs and contacts are never touched.
 
